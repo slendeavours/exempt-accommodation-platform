@@ -106,7 +106,7 @@ Open **Verified Data Sources** at the bottom of the sidebar to see the fifteen g
 
 The map always loads the latest export from this repository, so the link never needs updating after a pipeline run. The period under each layer name shows how current that layer is. Different sources publish on different cycles, so the layers won't all show the same date. If a figure looks out of date, refresh the page.
 
-The run behind the current export is recorded in [`data/signals/latest.json`](https://raw.githubusercontent.com/slendeavours/ONS_Population_Estimates/main/data/signals/latest.json) (`run_id` and `generated_at`).
+The run behind the current export is recorded in [`data/signals/latest.json`](https://raw.githubusercontent.com/slendeavours/exempt-accommodation-platform/main/data/signals/latest.json) (`run_id` and `generated_at`).
 
 ---
 
@@ -126,5 +126,5 @@ The run behind the current export is recorded in [`data/signals/latest.json`](ht
 ## Using the Data Elsewhere
 
 - **Screenshot**: use your browser's or operating system's screenshot tool.
-- **Boundaries**: [`data/boundaries/la_boundaries.geojson`](https://raw.githubusercontent.com/slendeavours/ONS_Population_Estimates/main/data/boundaries/la_boundaries.geojson) opens directly in QGIS as a vector layer.
-- **Signals**: [`data/signals/staging_la_signals_latest.json`](https://raw.githubusercontent.com/slendeavours/ONS_Population_Estimates/main/data/signals/staging_la_signals_latest.json) holds every figure in the panel, one row per authority. Join it to the boundaries on `lad24cd`.
+- **Boundaries**: [`data/boundaries/la_boundaries.geojson`](https://raw.githubusercontent.com/slendeavours/exempt-accommodation-platform/main/data/boundaries/la_boundaries.geojson) opens directly in QGIS as a vector layer.
+- **Signals**: [`data/signals/staging_la_signals_latest.json`](https://raw.githubusercontent.com/slendeavours/exempt-accommodation-platform/main/data/signals/staging_la_signals_latest.json) holds every figure in the panel, one row per authority. Join it to the boundaries on `lad24cd`.

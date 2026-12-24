@@ -78,9 +78,9 @@ After each **Workflow 1 pipeline run**. The run ID and timestamp are displayed i
 
 | File | URL |
 | --- | --- |
-| la_boundaries.geojson | `https://raw.githubusercontent.com/slendeavours/ONS_Population_Estimates/main/data/boundaries/la_boundaries.geojson` |
-| staging_la_signals_latest.json | `https://raw.githubusercontent.com/slendeavours/ONS_Population_Estimates/main/data/signals/staging_la_signals_latest.json` |
-| latest.json (metadata) | `https://raw.githubusercontent.com/slendeavours/ONS_Population_Estimates/main/data/signals/latest.json` |
+| la_boundaries.geojson | `https://raw.githubusercontent.com/slendeavours/exempt-accommodation-platform/main/data/boundaries/la_boundaries.geojson` |
+| staging_la_signals_latest.json | `https://raw.githubusercontent.com/slendeavours/exempt-accommodation-platform/main/data/signals/staging_la_signals_latest.json` |
+| latest.json (metadata) | `https://raw.githubusercontent.com/slendeavours/exempt-accommodation-platform/main/data/signals/latest.json` |
 
 ## Repository Structure
 

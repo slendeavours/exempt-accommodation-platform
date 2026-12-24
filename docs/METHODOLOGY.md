@@ -392,4 +392,4 @@ This section previously read "December 2024 ... BUC". Both were wrong. Two indep
 
 Pipeline and data questions: [sl@slendeavours.org](mailto:sl@slendeavours.org)
 
-GitHub: [github.com/slendeavours/ONS_Population_Estimates](https://github.com/slendeavours/ONS_Population_Estimates)
+GitHub: [github.com/slendeavours/exempt-accommodation-platform](https://github.com/slendeavours/exempt-accommodation-platform)
