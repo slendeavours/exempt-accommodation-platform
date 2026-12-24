@@ -2,7 +2,7 @@
 
 <!-- repo-meta
 status: active
-last-reviewed: 2026-10-05
+last-reviewed: 2026-12-24
 type: tool
 consumed-by: map.slendeavours.org
 -->
