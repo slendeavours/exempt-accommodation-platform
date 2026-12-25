@@ -34,7 +34,7 @@ import psycopg2
 import psycopg2.extras
 from dotenv import load_dotenv
 
-load_dotenv(r"C:\Users\slewi\ucws-repo\.env")
+load_dotenv(r"C:\Users\slewi\Projects\slendeavours\uces\ucws-repo\.env")
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 SEMI = {'Semi-independent, transitional accommodation', 'Foyers', 'Supported lodgings'}

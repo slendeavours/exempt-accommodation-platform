@@ -36,7 +36,7 @@
     "url": "https://assets.publishing.service.gov.uk/media/696f605ff6aa424b452e3359/2025_Local_Authority_Drop_Down.xlsx",
     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
     "file_size": 1800242,
-    "path": "C:\\Users\\slewi\\ucws-repo\\data\\raw\\s22_ctb\\2025_Local_Authority_Drop_Down.xlsx",
+    "path": "C:\\Users\\slewi\\Projects\\slendeavours\\uces\\ucws-repo\\data\\raw\\s22_ctb\\2025_Local_Authority_Drop_Down.xlsx",
     "technical_notes_url": "https://www.gov.uk/government/statistics/council-taxbase-2025-in-england/local-authority-council-taxbase-in-england-2025-technical-notes",
     "all_attachments": [
       "Local authority Council Taxbase in England 2025 (revised)",
@@ -53,7 +53,7 @@
     "content_type": "application/vnd.oasis.opendocument.spreadsheet",
     "file_size": 311603,
     "public_updated": "2026-06-25T09:30:03+01:00",
-    "path": "C:\\Users\\slewi\\ucws-repo\\data\\raw\\s22_ctb\\Live_Table_615.ods"
+    "path": "C:\\Users\\slewi\\Projects\\slendeavours\\uces\\ucws-repo\\data\\raw\\s22_ctb\\Live_Table_615.ods"
   },
   "publication": "Council Taxbase 2025 in England \u2014 Council Taxbase: Local authority level data for 2025 (revised); first published 2025-11-06, revised 2026-01-21",
   "england": {

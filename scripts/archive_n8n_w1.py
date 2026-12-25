@@ -30,7 +30,7 @@ if hasattr(sys.stdout, "reconfigure"):
 
 W1_ID = "IrrglXLYcphSg5bC"
 NEW_NAME = "DO NOT RUN - replaced by scripts/w1_run.py (W1)"
-BACKUP_DIR = Path("C:/Users/slewi/ucws-repo/docs/n8n-era-source-docs")
+BACKUP_DIR = Path("C:/Users/slewi/Projects/slendeavours/uces/ucws-repo/docs/n8n-era-source-docs")
 COLS = 'id, name, active, "isArchived", nodes, connections'
 
 

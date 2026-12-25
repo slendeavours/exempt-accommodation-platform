@@ -1,6 +1,6 @@
 import os,json,urllib.request,urllib.parse,time
 from dotenv import load_dotenv
-load_dotenv(r"C:\Users\slewi\ucws-repo\.env")
+load_dotenv(r"C:\Users\slewi\Projects\slendeavours\uces\ucws-repo\.env")
 K=os.getenv('StatXplore_API_Key')
 def sx(path,tries=5):
     for i in range(tries):

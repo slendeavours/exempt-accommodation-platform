@@ -7,7 +7,7 @@ import subprocess
 import os
 import hashlib
 
-OUTER = r"C:\Users\slewi\ucws-repo"
+OUTER = r"C:\Users\slewi\Projects\slendeavours\uces\ucws-repo"
 LIVE = os.path.join(OUTER, "ONS_Population_Estimates")
 os.chdir(OUTER)
 

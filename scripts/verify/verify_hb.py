@@ -1,6 +1,6 @@
 import os,json,urllib.request,urllib.parse,time,psycopg2,psycopg2.extras
 from dotenv import load_dotenv
-load_dotenv(r"C:\Users\slewi\ucws-repo\.env")
+load_dotenv(r"C:\Users\slewi\Projects\slendeavours\uces\ucws-repo\.env")
 K=os.getenv('StatXplore_API_Key')
 DB='str:database:hb_new'; CNT='str:count:hb_new:V_F_HB_NEW'
 GEO='str:field:hb_new:V_F_HB_NEW:ADMIN_LA_CODE'

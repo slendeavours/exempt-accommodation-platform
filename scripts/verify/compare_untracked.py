@@ -4,7 +4,7 @@ import os
 import hashlib
 import collections
 
-OUTER = r"C:\Users\slewi\ucws-repo"
+OUTER = r"C:\Users\slewi\Projects\slendeavours\uces\ucws-repo"
 LIVE = os.path.join(OUTER, "ONS_Population_Estimates")
 SKIP_DIRS = {"__pycache__", ".git", "node_modules", ".claude", ".vscode"}
 
